@@ -27,6 +27,7 @@ help_changelog=Visuali&zza novità programma
 help_updates=Controlla a&ggiornamenti...
 help_debug=Informazioni &debug
 help_about=&Informazioni sul programma
+
 [toolbar]
 apply=Applica
 refresh=Aggiorna
@@ -42,31 +43,37 @@ refresh_tip=Elimina profilo
 refresh_tip=Azzera impostazioni
 tip=Impostazioni
 tip=Minimizza nella barra di sistema
+
 [heading]
 adapter=Seleziona scheda di rete
 profiles=Profili
 profileProperties=Proprietà IP profilo
 adapterProperties=Proprietà attuali scheda di rete
+
 [misc]
 MAC_address=Indirizzo MAC
 computerName=Nome computer
+
 [IP]
 auto=Impostazione automatica indirizzo IP
 man=Impostazione manuale indirizzo IP
 address=Indirizzo IP
 subnet=Maschera sottorete
 gateway=Gateway
+
 [DNS]
 auto=Impostazione automatica indirizzo DNS
 man=Impostazione manuale indirizzo DNS
 pref=Server DNS primario
 alt=Server DNS secondario
 register=Indirizzo registrazione
+
 [CurrentProperties]
 dhcp=Server DHCP
 state=Stato scheda di rete
 state_disabled=Disabilitata
 state_enabled=Abilitata
+
 [status]
 ready=Pronto
 timeout=Timeout azione! Comando annullato.
@@ -88,6 +95,7 @@ selectError=Nessun profilo selezionato!
 noIniFile=File Profiles.ini non trovato - verrà creato un nuovo file
 IniError=Si è verificato un errore durante la lettura del file profiles.ini
 profileListError=Si è verificato un errore durante la creazione dell'elenco profili
+
 [message]
 error_com=Errore COM
 error_number=Codice errore
@@ -96,6 +104,7 @@ updates_desc=Si è verificato un errore durante durante il download dell'aggiorn
 error_adapters=Si è verificato un errore durante il rilevamento delle schede di rete.
 error_warning=Attenzione
 error_rename=Questo nome profilo esiste già
+
 [settings]
 title=Impostazioni
 startupInTray=Avvia ridotto nella barra di sistema
@@ -104,14 +113,17 @@ saveAdapter=Salva scheda nel profilo
 autoUpdate=Abilita aggiornamento automatico
 cancel=Annulla
 save=Salva
+
 [hide_adapters]
 title=Elenco schede di rete nascoste
 desc=Seleziona schede da nascondere
 cancel=Annulla
 save=Salva
+
 [changelog]
 title=Novità programma
 desc=Novità programma
+
 [about]
 title=Informazioni sul programma
 version=Versione
@@ -121,6 +133,7 @@ license=Licenza
 description=Un'utility portatile per la modifica degli indirizzi IP che permette all'utente di modificare facilmente e velocemente le impostazioni di reti più comuni per qualsiasi tipo di connessione.
 icons=Icone programma realizzate da 
 ok=OK
+
 [update]
 title=Controlla aggiornamenti
 yourVersion=Versione installata
@@ -128,10 +141,10 @@ latestVersion=Versione disponibile
 messageLatest=La versione installata è aggiornata
 messageNew=È disponibile una nuova versione
 messageNew_here=qui
+
 [tray]
 hide=Nascondi
 show=Ripristina
 about=Info sul programma
 exit=Esci
-
 ```
