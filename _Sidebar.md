@@ -1,8 +1,8 @@
 <ul>
-  <li>Home</li>
-  <li>Translations
+  <li>[Home](home)</li>
+  <li>[Translations](Translations)
     <ul>
-      <li>en-US</li>
+      <li>[en-US](lang__en_us)</li>
     </ul>
   </li>
 </ul>
