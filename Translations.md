@@ -1,0 +1,14 @@
+Current Available Translations
+
+<table>
+    <tr>
+        <th>Language Family</th>
+        <th>Language Code</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td rowspan="1">English</td>
+        <td>en-US</td>
+        <td>American English</td>
+    </tr>
+</table>​
