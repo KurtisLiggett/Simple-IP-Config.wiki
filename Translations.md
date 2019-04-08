@@ -11,4 +11,9 @@ Current Available Translations
         <td>[[en-US|lang__en_us]]</td>
         <td>American English</td>
     </tr>
+    <tr>
+        <td rowspan="1">Italian</td>
+        <td>[[it-IT|lang__it_IT]]</td>
+        <td>Standard Italian</td>
+    </tr>
 </table>​
