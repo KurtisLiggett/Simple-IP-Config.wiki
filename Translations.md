@@ -8,7 +8,7 @@ Current Available Translations
     </tr>
     <tr>
         <td rowspan="1">English</td>
-        <td>en-US</td>
+        <td>[[en-US|lang__en_us]]</td>
         <td>American English</td>
     </tr>
 </table>​
