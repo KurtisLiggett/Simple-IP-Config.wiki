@@ -109,8 +109,8 @@ save=Save
 [hide_adapters]
 title=Adapter Blacklist
 desc=Select Adapters to Hide
-cancel=Adapter Blacklist
-save=Adapter Blacklist
+cancel=Cancel
+save=Save
 [changelog]
 title=Change Log
 desc=Changelog
