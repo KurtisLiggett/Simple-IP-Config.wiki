@@ -1,3 +1,5 @@
+en-us.ini
+
 ```INI
 [menu]
 file=&File
