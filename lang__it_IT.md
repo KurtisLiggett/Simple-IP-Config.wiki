@@ -1,3 +1,4 @@
+```INI
 [menu]
 file=&File
 file_apply=&Applica profilo
@@ -132,3 +133,5 @@ hide=Nascondi
 show=Ripristina
 about=Info sul programma
 exit=Esci
+
+```
