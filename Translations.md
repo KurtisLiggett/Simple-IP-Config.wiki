@@ -16,4 +16,9 @@ Current Available Translations
         <td>[[it-IT|lang__it_IT]]</td>
         <td>Standard Italian</td>
     </tr>
+  <tr>
+        <td rowspan="1">German</td>
+        <td>[[de-DE|lang__de_DE]]</td>
+        <td>Standard German</td>
+    </tr>
 </table>​
